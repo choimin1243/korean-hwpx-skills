@@ -1,0 +1,4 @@
+interface:
+  display_name: "가정통신문 HWPX"
+  short_description: "빈 HWPX 틀로 가정통신문을 작성하고 시각 점검합니다."
+  default_prompt: "Use $family-notice-hwpx to create a Korean school family notice from a topic using the saved HWPX template."

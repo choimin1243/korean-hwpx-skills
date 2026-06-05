@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume HWPX Fill"
+  short_description: "Fill Korean resume HWPX templates from personal resume text."
+  default_prompt: "Fill this HWPX resume template with my resume information, verify the target cells visually, and save a completed copy."
